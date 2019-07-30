@@ -1,5 +1,4 @@
-Welcome to the GitHelper wiki!
+# Welcome to the GitHelper wiki!
 
-Содержание:
-
-[git init](https://github.com/Pestrich/GitHelper/wiki/git-init)
+## Содержание:
+1. [git init](https://github.com/Pestrich/GitHelper/wiki/git-init)
