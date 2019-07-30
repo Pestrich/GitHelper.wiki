@@ -1,6 +1,6 @@
 # Задаем имя пользователя и электронную почту
 
-### Глобально для всех проектов текущего пользователя:
+#### Глобально для всех проектов текущего пользователя:
 
 `$ git config —global user.name «John Doe»`
 `$ git config —global user.email johndoe@example.com`
