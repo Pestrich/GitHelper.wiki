@@ -1,3 +1,5 @@
 Welcome to the GitHelper wiki!
 
-Здесь будет располагаться содержание.
+Содержание:
+
+[git init](https://github.com/Pestrich/GitHelper/wiki/git-init)
