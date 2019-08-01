@@ -2,49 +2,49 @@
 
 #### Глобально для всех проектов текущего пользователя:
 
-`$ git config —global user.name «John Doe»`
+`$ git config --global user.name «John Doe»`
 
-`$ git config —global user.email johndoe@example.com`
+`$ git config --global user.email johndoe@example.com`
 
 #### Для конкретного проекта (эти настройки переопределят глобальные):
 
-`$ git config —local user.name «John Doe»`
+`$ git config --local user.name «John Doe»`
 
-`$ git config —local user.email johndoe@example.com`
+`$ git config --local user.email johndoe@example.com`
 
 # Просмотр настроек Git
 
 #### Всех (глобальных, системных и локальных). Некоторые параметры могут появится в списке несколько раз, так как читаются из трех файлов настроек:
 
-`$ git config —list`
+`$ git config --list`
 
 #### Локальных для определенного проекта:
 
-`$ git config —local —list`
+`$ git config --local --list`
 
 #### Системных:
 
-`$ git config —system —list`
+`$ git config --system --list`
 
 # Настройка русских шрифтов (cp1251) в Git
 
 #### Настраиваем правильное отображение файлов с русскими названиями в командах Git:
 
-`$ git config —local core.quotepath false`
+`$ git config --local core.quotepath false`
 
 #### Настраиваем кодировку Windows cp1251 для коммитов в Git:
 
-`$ git config —local core.pager «iconv.exe -f cp1251 -t utf-8 | less»`
+`$ git config --local core.pager «iconv.exe -f cp1251 -t utf-8 | less»`
 
-`$ git config —local i18n.commitEncoding utf8`
+`$ git config --local i18n.commitEncoding utf8`
 
-`$ git config —local i18n.logoutputencoding cp1251`
+`$ git config --local i18n.logoutputencoding cp1251`
 
 Эти команды точно работают в msysgit 1.9.5. Как будет в других версия не знаю. Но надеюсь, что в более новых тоже будет работать. Так же они правильно работают при установке Git из пакетов Cygwin.
 
 #### Так же можно задать кодовую страницу для файлов проекта командой:
 
-`$ git config —local i18n.filesEncoding windows-1251`
+`$ git config --local i18n.filesEncoding windows-1251`
 
 А вообще лучше вести проекты в кодировке UTF-8, если это возможно конечно.
 
