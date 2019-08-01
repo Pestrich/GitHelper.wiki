@@ -7,3 +7,4 @@
 4. [Получение справки - git help](https://github.com/Pestrich/GitHelper/wiki/git-help)
 5. [Просмотр информации о состоянии файлов в Git - git status](https://github.com/Pestrich/GitHelper/wiki/git-status)
 6. [Просмотр разницы в Git - git diff](https://github.com/Pestrich/GitHelper/wiki/git-diff)
+7. [Фиксация изменений (коммит) в Git - git commit](https://github.com/Pestrich/GitHelper/wiki/git-commit)
