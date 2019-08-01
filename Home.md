@@ -13,3 +13,4 @@
 10. [Просмотр истории коммитов - git log](https://github.com/Pestrich/GitHelper/wiki/git-log)
 11. [Отмена изменений - git commit/reset/checkout](https://github.com/Pestrich/GitHelper/wiki/git-cancel)
 12. [Работа с удаленными репозиториями - git remote](https://github.com/Pestrich/GitHelper/wiki/git-remote)
+13. [Работа с ветками - git branch](https://github.com/Pestrich/GitHelper/wiki/git-branch)
