@@ -23,3 +23,23 @@
 #### Системных:
 
 `$ git config —system —list`
+
+# Настройка русских шрифтов (cp1251) в Git
+
+#### Настраиваем правильное отображение файлов с русскими названиями в командах Git:
+
+`$ git config —local core.quotepath false`
+
+#### Настраиваем кодировку Windows cp1251 для коммитов в Git:
+
+`$ git config —local core.pager «iconv.exe -f cp1251 -t utf-8 | less»`
+`$ git config —local i18n.commitEncoding utf8`
+`$ git config —local i18n.logoutputencoding cp1251`
+
+Эти команды точно работают в msysgit 1.9.5. Как будет в других версия не знаю. Но надеюсь, что в более новых тоже будет работать. Так же они правильно работают при установке Git из пакетов Cygwin.
+
+#### Так же можно задать кодовую страницу для файлов проекта командой:
+
+`$ git config —local i18n.filesEncoding windows-1251`
+
+А вообще лучше вести проекты в кодировке UTF-8, если это возможно конечно.
