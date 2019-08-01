@@ -16,7 +16,8 @@
 13. [Работа с ветками - git branch](https://github.com/Pestrich/GitHelper/wiki/git-branch)
 14. [Переключение веток - git checkout](https://github.com/Pestrich/GitHelper/wiki/git-checkout)
 15. [Слияние веток - git merge](https://github.com/Pestrich/GitHelper/wiki/git-merge)
-16. [Работа с метками - git tag](https://github.com/Pestrich/GitHelper/wiki/git-tag)
+16. [Перемещение веток - git rebase](https://github.com/Pestrich/GitHelper/wiki/git-rebase)
 17. [Задание псевдонимов для команд Git - alias](https://github.com/Pestrich/GitHelper/wiki/git-alias)
-18. [Разное - miscellanea](https://github.com/Pestrich/GitHelper/wiki/git-miscellanea)
+18. [Работа с метками - git tag](https://github.com/Pestrich/GitHelper/wiki/git-tag)
+19. [Разное - miscellanea](https://github.com/Pestrich/GitHelper/wiki/git-miscellanea)
 
