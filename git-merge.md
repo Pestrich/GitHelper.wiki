@@ -5,3 +5,7 @@
 `$ git checkout master`
 
 `$ git merge hotfix`
+
+#### Отмена слияния:
+
+`$ git merge --abort`
