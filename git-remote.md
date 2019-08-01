@@ -38,4 +38,4 @@
 
 #### Удалить ветку serverfix на удаленном сервере:
 
-`$ git push origin —delete serverfix`
+`$ git push origin --delete serverfix`
