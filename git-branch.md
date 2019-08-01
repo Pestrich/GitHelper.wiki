@@ -44,6 +44,10 @@
 
 `$ git branch -d <имя_ветки>`
 
+#### Удалить ветку serverfix на удаленном сервере:
+
+`$ git push origin --delete serverfix`
+
 #### Переключится на ветку:
 
 `$ git checkout <имя_ветки>`
