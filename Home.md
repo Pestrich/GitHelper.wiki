@@ -6,3 +6,4 @@
 3. [Задаем имя пользователя и электронную почту. Просмотр настроек Git - git config](https://github.com/Pestrich/GitHelper/wiki/git-config)
 4. [Получение справки - git help](https://github.com/Pestrich/GitHelper/wiki/git-help)
 5. [Просмотр информации о состоянии файлов в Git - git status](https://github.com/Pestrich/GitHelper/wiki/git-status)
+6. [Просмотр разницы в Git - git diff](https://github.com/Pestrich/GitHelper/wiki/git-diff)
