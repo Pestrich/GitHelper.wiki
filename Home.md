@@ -4,3 +4,4 @@
 1. [Создание локального репозитория - git init](https://github.com/Pestrich/GitHelper/wiki/git-init)
 2. [Клонирование репозитория - git clone](https://github.com/Pestrich/GitHelper/wiki/git-clone)
 3. [Задаем имя пользователя и электронную почту. Просмотр настроек Git - git config](https://github.com/Pestrich/GitHelper/wiki/git-config)
+4. [Получение справки - git help](https://github.com/Pestrich/GitHelper/wiki/git-help)
