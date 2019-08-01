@@ -9,3 +9,4 @@
 6. [Просмотр разницы в Git - git diff](https://github.com/Pestrich/GitHelper/wiki/git-diff)
 7. [Фиксация изменений (коммит) в Git - git commit](https://github.com/Pestrich/GitHelper/wiki/git-commit)
 8. [Удаление файлов из Git - git rm](https://github.com/Pestrich/GitHelper/wiki/git-rm)
+9. [Переименование файла - git mv](https://github.com/Pestrich/GitHelper/wiki/git-mv)
