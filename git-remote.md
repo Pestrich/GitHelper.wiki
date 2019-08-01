@@ -35,3 +35,7 @@
 #### Удаление удаленного репозитория (попросту отключение от него — в примере от origin):
 
 `$ git remote rm origin`
+
+#### Удалить ветку serverfix на удаленном сервере:
+
+`$ git push origin —delete serverfix`
