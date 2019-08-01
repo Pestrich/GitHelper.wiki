@@ -18,4 +18,5 @@
 15. [Слияние веток - git merge](https://github.com/Pestrich/GitHelper/wiki/git-merge)
 16. [Работа с метками - git tag](https://github.com/Pestrich/GitHelper/wiki/git-tag)
 17. [Задание псевдонимов для команд Git - alias](https://github.com/Pestrich/GitHelper/wiki/git-alias)
+18. [Разное - miscellanea](https://github.com/Pestrich/GitHelper/wiki/git-miscellanea)
 
