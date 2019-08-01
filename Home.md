@@ -12,3 +12,4 @@
 9. [Переименование файла - git mv](https://github.com/Pestrich/GitHelper/wiki/git-mv)
 10. [Просмотр истории коммитов - git log](https://github.com/Pestrich/GitHelper/wiki/git-log)
 11. [Отмена изменений - git commit/reset/checkout](https://github.com/Pestrich/GitHelper/wiki/git-cancel)
+12. [Работа с удаленными репозиториями - git remote](https://github.com/Pestrich/GitHelper/wiki/git-remote)
