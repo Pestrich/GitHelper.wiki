@@ -3,11 +3,13 @@
 #### Глобально для всех проектов текущего пользователя:
 
 `$ git config —global user.name «John Doe»`
+
 `$ git config —global user.email johndoe@example.com`
 
 #### Для конкретного проекта (эти настройки переопределят глобальные):
 
 `$ git config —local user.name «John Doe»`
+
 `$ git config —local user.email johndoe@example.com`
 
 # Просмотр настроек Git
@@ -33,7 +35,9 @@
 #### Настраиваем кодировку Windows cp1251 для коммитов в Git:
 
 `$ git config —local core.pager «iconv.exe -f cp1251 -t utf-8 | less»`
+
 `$ git config —local i18n.commitEncoding utf8`
+
 `$ git config —local i18n.logoutputencoding cp1251`
 
 Эти команды точно работают в msysgit 1.9.5. Как будет в других версия не знаю. Но надеюсь, что в более новых тоже будет работать. Так же они правильно работают при установке Git из пакетов Cygwin.
