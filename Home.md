@@ -11,3 +11,4 @@
 8. [Удаление файлов из Git - git rm](https://github.com/Pestrich/GitHelper/wiki/git-rm)
 9. [Переименование файла - git mv](https://github.com/Pestrich/GitHelper/wiki/git-mv)
 10. [Просмотр истории коммитов - git log](https://github.com/Pestrich/GitHelper/wiki/git-log)
+11. [Отмена изменений - git commit/reset/checkout](https://github.com/Pestrich/GitHelper/wiki/git-cancel)
