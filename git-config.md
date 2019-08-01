@@ -55,3 +55,11 @@
 Или же перед каждой операцией работы с удаленным репозиторием вставлять доп команду:
 
 `$ git -c http.sslVerify=false push origin newbranch`
+
+#### Задание псевдонима в конфиге Git:
+
+`$ git config --global alias.co checkout`
+
+Теперь достаточно давать команду:
+
+`$ git co`
