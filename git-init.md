@@ -10,6 +10,6 @@
 
 #### Создание репозитория Git для совместной работы:
 
-`$ git init —bare —share sharedproject.git`
+`$ git init --bare --share sharedproject.git`
 
 Данная команда создает каталог с именем sharedproject.git c правами на запись в него.
