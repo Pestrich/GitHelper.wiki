@@ -2,11 +2,11 @@
 
 #### Клонирование удаленного репозитория в локальный каталог с именем по умолчанию:
 
-`$ git clone https://github.com/n0tb0dy/RemoreBranches.git`
+`$ git clone https://github.com/UserName/UpRemote.git`
 
 #### Клонирование удаленного репозитория в локальный каталог с указанным именем:
 
-`$ git clone https://github.com/n0tb0dy/RemoreBranches.git LocalBranches`
+`$ git clone https://github.com/UserName/UpRemote.git LocalBranches`
 
 #### Клонирование локального репозитория на удаленный:
 
@@ -14,7 +14,7 @@
 
 1. Связываем локальный репозиторий с удаленным:
 
-`$ git remote add origin https://github.com/n0tb0dy/UpRemote.git`
+`$ git remote add origin https://github.com/UserName/UpRemote.git`
 
 2. Верифицируем что удаленный репозиторий связан с нашим:
 
