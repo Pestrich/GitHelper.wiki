@@ -16,3 +16,4 @@
 13. [Работа с ветками - git branch](https://github.com/Pestrich/GitHelper/wiki/git-branch)
 14. [Переключение веток - git checkout](https://github.com/Pestrich/GitHelper/wiki/git-checkout)
 15. [Слияние веток - git merge](https://github.com/Pestrich/GitHelper/wiki/git-merge)
+16. [Работа с метками - git tag](https://github.com/Pestrich/GitHelper/wiki/git-tag)
