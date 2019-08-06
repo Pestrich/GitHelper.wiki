@@ -19,5 +19,7 @@
 16. [Перемещение - git rebase](https://github.com/Pestrich/GitHelper/wiki/git-rebase)
 17. [Задание псевдонимов для команд Git - alias](https://github.com/Pestrich/GitHelper/wiki/git-alias)
 18. [Работа с метками - git tag](https://github.com/Pestrich/GitHelper/wiki/git-tag)
-19. [Разное - miscellanea](https://github.com/Pestrich/GitHelper/wiki/git-miscellanea)
+19. [Получение данные - git pull](https://github.com/Pestrich/GitHelper/wiki/git-pull)
+20. [Отправка изменений - git push](https://github.com/Pestrich/GitHelper/wiki/git-push)
+21. [Разное - miscellanea](https://github.com/Pestrich/GitHelper/wiki/git-miscellanea)
 
