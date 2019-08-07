@@ -1,6 +1,12 @@
-# Задаем имя пользователя и электронную почту
+# Задаем конфигурацию Git
 
-#### Глобально для всех проектов текущего пользователя:
+#### Глобально для системы:
+
+`$ git config --system user.name «John Doe»`
+
+`$ git config --system user.email johndoe@example.com`
+
+#### Глобально для всех проектов текущего пользователя (эти настройки переопределяют системные):
 
 `$ git config --global user.name «John Doe»`
 
@@ -18,13 +24,47 @@
 
 `$ git config --list`
 
+#### Системных:
+
+`$ git config --system --list`
+
+#### Глобальных:
+
+`$ git config --global --list`
+
 #### Локальных для определенного проекта:
 
 `$ git config --local --list`
 
-#### Системных:
+# Удаление настроек Git
 
-`$ git config --system --list`
+#### Удаление конкретных системных настроек:
+
+`$ git config --system --unset user.name`
+
+#### Удаление конкретных глобальных настроек:
+
+`$ git config --global --unset user.name`
+
+#### Удаление конкретных локальных настроек:
+
+`$ git config --local --unset user.name`
+
+`$ git config --unset user.name`
+
+#### Удаление секции системных настроек:
+
+`$ git config --system --remove-section user`
+
+#### Удаление секции глобальных настроек:
+
+`$ git config --global --remove-section user`
+
+#### Удаление секции локальных настроек:
+
+`$ git config --local --remove-section user`
+
+`$ git config --remove-section user`
 
 # Настройка русских шрифтов (cp1251) в Git
 
