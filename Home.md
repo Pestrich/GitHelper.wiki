@@ -24,5 +24,6 @@
 21. [Получение коммитов - git cherry-pick](https://github.com/Pestrich/GitHelper/wiki/git-cherry-pick)
 22. [Отслеживание новых файлов - git add](https://github.com/Pestrich/GitHelper/wiki/git-add)
 23. [Очистка проекта от неотслеживаемых файлов и директорий - git clean](https://github.com/Pestrich/GitHelper/wiki/git-clean)
-24. [Разное - miscellanea](https://github.com/Pestrich/GitHelper/wiki/git-miscellanea)
+24. [Просмотр автора последнего изменения строки - git blame](https://github.com/Pestrich/GitHelper/wiki/git-blame)
+25. [Разное - miscellanea](https://github.com/Pestrich/GitHelper/wiki/git-miscellanea)
 
