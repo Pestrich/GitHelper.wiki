@@ -52,12 +52,6 @@
 
 `$ git diff ffd6b37 c258082 —cc test.txt`
 
-#### Посмотреть изменения файла test.txt между двумя коммитами c помощью внешних утилит ExamDiffPro и P4Merge:
-
-`$ git difftool 9491cc8 02c1df6 --tool=edp —cc test.txt`
-
-`$ git difftool 9491cc8 02c1df6 --tool=p4m —cc test.txt`
-
 #### Картинка иллюстрирующая разницу между различными типами diff:
 
 ![](https://github.com/Pestrich/GitHelper/blob/master/git%20diff.png)
