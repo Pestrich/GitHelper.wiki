@@ -49,3 +49,7 @@
 `$ git difftool 9491cc8 02c1df6 --tool=edp —cc test.txt`
 
 `$ git difftool 9491cc8 02c1df6 --tool=p4m —cc test.txt`
+
+#### Картинка иллюстрирующая разницу между различными типами diff:
+
+![](https://github.com/Pestrich/GitHelper/blob/master/git%20diff.png)
