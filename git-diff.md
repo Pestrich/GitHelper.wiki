@@ -54,7 +54,7 @@
 
 #### Картинка иллюстрирующая разницу между различными типами diff:
 
-![](https://github.com/Pestrich/GitHelper/blob/master/git%20diff.png)
+![](https://github.com/Pestrich/GitHelper/blob/master/images/git_diff.png)
 
 #### Посмотреть изменения с включенной опцией показа по словам:
 
