@@ -6,6 +6,10 @@
 
 `$ git merge hotfix`
 
+#### Показать общий коммит:
+
+`$ git merge-base master feature`
+
 #### Отмена слияния:
 
 `$ git merge --abort`
