@@ -10,6 +10,10 @@
 
 `$ git merge --no-ff feature`
 
+#### Слияние веток без связи с источником (не будет истории коммитов, вместо это будет только текущий):
+
+`$ git merge --squash feature`
+
 #### Показать общий коммит:
 
 `$ git merge-base master feature`
