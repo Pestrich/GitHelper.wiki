@@ -6,6 +6,10 @@
 
 `$ git merge hotfix`
 
+#### Слияние веток с запретом перемотки (всегда создавать мержевый коммит):
+
+`$ git merge --no-ff feature`
+
 #### Показать общий коммит:
 
 `$ git merge-base master feature`
