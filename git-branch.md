@@ -52,6 +52,14 @@
 
 `$ git branch -D <имя_ветки>`
 
+#### Показать ветки объединенные с текущей:
+
+`$ git branch --merged`
+
+#### Показать ветки не объединенные с текущей:
+
+`$ git branch --no-merged`
+
 #### Удалить ветку serverfix на удаленном сервере:
 
 `$ git push origin --delete serverfix`
