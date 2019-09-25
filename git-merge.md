@@ -10,6 +10,16 @@
 
 `$ git merge-base master feature`
 
+#### Выбор версии файла при конфликте:
+
+`$ git checkout --ours index.html` - Вытащить файл, который соответствует состоянию на master
+
+`$ git checkout --theirs index.html` - Вытащить файл, который соответствует состоянию на feature
+
+`$ git checkout --merge index.html` - Вернуться к решению конфликта
+
+`$ git checkout --conflict=diff3 --merge index.html` - Отобразить конфликт с базовой версией файла.
+
 #### Отмена слияния:
 
 `$ git merge --abort`
