@@ -38,6 +38,14 @@
 
 Это создаст новый «Merge commit» в ветке feature, который содержит историю обеих веток. 
 
+Вот так выглядит структура репозитория до слияния:
+
+![](https://github.com/Pestrich/GitHelper/blob/master/images/git_branch_before_merge.png)
+
+А так, после:
+
+![](https://github.com/Pestrich/GitHelper/blob/master/images/git_branch_after_merge.png)
+
 Флаг --no-ff вынуждает Git всегда создавать новый объект коммита при слиянии, даже если слияние может быть осуществлено алгоритмом fast-forward (перемоткой). Это позволяет не терять информацию о том, что ветка существовала, и группирует вместе все внесённые изменения. Сравните:
 
 ![](https://github.com/Pestrich/GitHelper/blob/master/images/git_merge.png)
@@ -79,6 +87,14 @@
 `$ git rebase master`
 
 Это перемещает всю ветку функции в главную ветку. История проекта изменяется, создаются новые коммиты для каждого коммита в основной ветке.
+
+Вот так выглядит структура репозитория до перемещения:
+
+![](https://github.com/Pestrich/GitHelper/blob/master/images/git_branch_before_rebase.png)
+
+А так, после:
+
+![](https://github.com/Pestrich/GitHelper/blob/master/images/git_branch_after_rebase.png)
 
 Перемещение работает следующим образом:
 
