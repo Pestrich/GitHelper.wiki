@@ -32,7 +32,7 @@
 
 `$ git merge master`
 
-(or)
+(или)
 
 `$ git merge master feature`
 
@@ -111,13 +111,7 @@
 
 `$ git rebase -i master`
 
-Это откроет редактор, перечислив все коммиты, которые будут перемещены.
-
-pick 22d6d7c Commit message#1
-
-pick 44e8a9b Commit message#2
-
-pick 79f1d2h Commit message#3
+Это откроет редактор, перечислив все коммиты, которые будут перемещены:
 
 ![](https://github.com/Pestrich/GitHelper/blob/master/images/git_rebase_-i_commit.png)
 
@@ -137,7 +131,14 @@ pick 79f1d2h Commit message#3
 
 Git не создал новый коммит для слияния. Он приостановил этот процесс до тех пор, пока вы не разрешите конфликт. Если вы хотите посмотреть, какие файлы не прошли слияние (на любом этапе после возникновения конфликта), выполните команду git status:
 
-// добавить либо код, либо картинку для примера.
+`$ git status`  
+`# On branch master`  
+`# Unmerged paths:`  
+`#   (use "git reset HEAD <file>..." to unstage)`  
+`#   (use "git add <file>..." to mark resolution)`  
+`#`  
+`#	both modified:      hello.rb`  
+`#`  
 
 Всё, что имеет отношение к конфликту слияния и что не было разрешено, отмечено как unmerged. Git добавляет стандартные маркеры к файлам, которые имеют конфликт, так что вы можете открыть их вручную и разрешить эти конфликты. Ваш файл содержит секцию, которая выглядит примерно так:
 
