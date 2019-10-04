@@ -91,3 +91,32 @@
     - `wordRegex = "\\*+|[^[:space:]*]+"`
 - Подключаем модуль для нужных файлов в .gitattributes:
     - `*.md diff=markdown`
+
+#### Показать только названия файлов в которых только модифайды между ветками master и prod_release игнорируя пробелы в конце строки, в файлах, исключая файлы с определенными расширениями:
+
+`$ git diff --diff-filter=M --name-only --ignore-space-at-eol prod_release master ':!*.orig' ':!*.png' ':!*.xml' ':!*.gz' ':!*.jpg' ':!*.jpeg' ':!*.svg' ':!*.pdf' ':!*.gif'`
+
+#### Показать изменения игнорируя различные пробелы:
+
+`git diff -w | git apply --cached --ignore-whitespace`
+
+`git diff --ignore-space-at-eol`
+
+`git diff --ignore-space-change`
+
+`git diff --ignore-all-space.`
+
+#### Показать только определенный тип изменений (добавленные файлы/удаленные/модифицированные и т.д.):
+
+--diff-filter=[ACDMRTUXB*]
+
+A Добавлено
+C Скопировано
+D Удалено
+M Изменено
+R Переименовано
+T изменить свой тип (режим)
+U Не работает
+X Неизвестно
+B имели сопряжение Broken
+* All-or-none
